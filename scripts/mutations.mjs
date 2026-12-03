@@ -247,8 +247,8 @@ const MUTATIONS = [
     anchor:
       'export const NEGATIVE_CLAIM =\n' +
       "  'Rotational pairs pass through SPECK\u2019s round function with high probability. ' +\n" +
-      "  'That says nothing about SPECK as specified: with its real key schedule the same ' +\n" +
-      "  'pairs do not survive two rounds.';",
+      "  'In this sample, no pairs survived beyond one round with SPECK’s real key schedule. ' +\n" +
+      "  'A finite sample cannot establish a zero probability.';",
     replacement:
       'export const NEGATIVE_CLAIM =\n' +
       "  'Rotational pairs pass through SPECK\u2019s round function with high probability.';",

@@ -329,5 +329,5 @@ export function realSchedule32(printed: readonly number[], rounds: number): numb
  */
 export const NEGATIVE_CLAIM =
   'Rotational pairs pass through SPECK’s round function with high probability. ' +
-  'That says nothing about SPECK as specified: with its real key schedule the same ' +
-  'pairs do not survive two rounds.';
+  'In this sample, no pairs survived beyond one round with SPECK’s real key schedule. ' +
+  'A finite sample cannot establish a zero probability.';

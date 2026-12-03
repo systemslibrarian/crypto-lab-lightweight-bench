@@ -700,7 +700,7 @@ test.describe('the negative claim', () => {
     // half, and it is read off the rendered verdict rather than asserted of a
     // flag.
     const verdict = page.locator('#rot-speck-output [data-verdict="rot-speck-verdict"]');
-    await expect(verdict).toContainText('ROUND FUNCTION PRESERVES ROTATION');
+    await expect(verdict).toContainText('ROTATED-KEY MODEL MATCHES IN ROUNDS 1–3');
     // No verdict anywhere in this panel reports a failure. If one did, the
     // fixture would be demonstrating the mechanism breaking rather than its
     // limit, and §4.1d would be unsatisfied.
@@ -717,7 +717,7 @@ test.describe('the negative claim', () => {
 
     // ── 3. The limitation is on screen IN THAT STATE ───────────────────────
     // The verdict itself reads as a result and a limit at once.
-    await expect(verdict).toContainText('ROUND FUNCTION PRESERVES ROTATION — AND THE REAL CIPHER DOES NOT');
+    await expect(verdict).toContainText('NO REAL-SCHEDULE SURVIVORS IN ROUNDS 2–6');
     // The real-schedule column really did find nothing past one round, which is
     // what makes the second clause true rather than merely printed.
     for (let r = 2; r <= 6; r++) {
@@ -728,8 +728,8 @@ test.describe('the negative claim', () => {
     await expect(claim).toBeVisible();
     await expect(claim).toContainText(
       'Rotational pairs pass through SPECK’s round function with high probability. ' +
-        'That says nothing about SPECK as specified: with its real key schedule the same ' +
-        'pairs do not survive two rounds.',
+        'In this sample, no pairs survived beyond one round with SPECK’s real key schedule. ' +
+        'A finite sample cannot establish a zero probability.',
     );
     // It is not inside a <details>, which §4.1d forbids.
     expect(

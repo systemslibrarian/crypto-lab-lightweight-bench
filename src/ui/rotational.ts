@@ -9,13 +9,12 @@
  *     of multiplying Lemma 1 once per addition. The folklore overestimates, and
  *     this run says by how much — which is the whole content of Lemma 2.
  *  3. SPECK32/64 for one to six rounds, SAMPLED, in two key models. The round
- *     function passes rotational pairs at about 0.375 per round. The real key
- *     schedule does not.
+ *     function is compared with a predicted per-round rate. The real-schedule
+ *     column reports whether any sampled pair survives.
  *
  * Run 3 is where the NEGATIVE CLAIM lives. When both columns have run, the
- * verdict reads as a success and a limit at once — the round function has the
- * property, and the cipher does not — and the negative-claim sentence is on
- * screen in that state, not behind a disclosure.
+ * verdict reports the sampled outcomes for both key models alongside their
+ * limits.
  */
 
 import {
@@ -480,16 +479,15 @@ function renderSpeck(
       roundFnHolds && realBreaksByTwo ? 'warn' : 'bad',
       'rot-speck-verdict',
       roundFnHolds && realBreaksByTwo
-        ? 'ROUND FUNCTION PRESERVES ROTATION — AND THE REAL CIPHER DOES NOT'
+        ? 'ROTATED-KEY MODEL MATCHES IN ROUNDS 1–3 — NO REAL-SCHEDULE SURVIVORS IN ROUNDS 2–6'
         : roundFnHolds
-          ? 'ROUND FUNCTION PRESERVES ROTATION'
+          ? 'ROTATED-KEY MODEL MATCHES IN ROUNDS 1–3'
           : 'THE MEASURED SURVIVAL DOES NOT MATCH THE PREDICTION',
       roundFnHolds
-        ? `With rotated round keys the survival fraction tracks ${p1.toPrecision(6)}^r for all ` +
-          `${MAX_ROUNDS} rounds, measured over ${samples.toLocaleString()} samples per point. ` +
+        ? `With rotated round keys, the measured fraction in each of the first three rounds is within 5% of ${p1.toPrecision(6)}^r, over ${samples.toLocaleString()} samples per point. ` +
           (realBreaksByTwo
             ? `With SPECK’s real key schedule, and the same ${samples.toLocaleString()} samples per point, ` +
-              `nothing survived two rounds.`
+              `no survivors were observed in rounds 2 through ${MAX_ROUNDS}.`
             : `The real-schedule column still shows survivors past one round.`)
         : `The rotated-round-key column is off the prediction by ${(worstError * 100).toFixed(1)}% at ` +
           `${samples.toLocaleString()} samples per point.`,
@@ -511,7 +509,7 @@ function renderSpeck(
           `Both columns above were run at ${samples.toLocaleString()} samples per point. The difference ` +
           `between them is one term: SPECK’s key schedule XORs the round counter in at every step, and a ` +
           `counter is not rotation-invariant, so the round keys of a rotated pair are not rotations of each ` +
-          `other. The property is real and it buys an attacker nothing here.`,
+          `other. The result compares these two classroom experiments.`,
       }),
     );
     holder.appendChild(claim);
@@ -760,8 +758,8 @@ function survivalChart(
         text:
           'The vertical axis is log base 2 of the surviving fraction, so a constant per-round probability is ' +
           'a straight line. The dashed grey line is the prediction from Lemma 1 raised to the round count. ' +
-          'Crosses on the amber floor are rounds where the real key schedule left no survivors at all — an ' +
-          'absence of evidence at this sample size, not a measured zero.',
+          'Crosses on the amber floor are rounds where the real key schedule left no survivors at all — a ' +
+          'zero survivor count at this sample size, with an unknown underlying probability.',
       }),
     ],
   });

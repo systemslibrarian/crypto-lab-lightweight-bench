@@ -72,10 +72,9 @@ Reach for this when you want to see *why* there is more than one lightweight cip
 implementing one of these five and want a reference whose conventions are spelled out, or when you
 want to watch the difference between a round-function property and a property of a cipher.
 
-**Do NOT read exhibit 5 as an attack on SPECK.** It is not one, and the exhibit shows you why not:
-the same pairs that sail through the round function do not survive two rounds of the real cipher.
-Anyone quoting the 0.375-per-round figure as a weakness in SPECK has read the first column and
-stopped.
+Exhibit 5 compares a rotated-key exercise with SPECK’s real key schedule over a finite sample.
+The 0.375 figure belongs to the round-function comparison. A result with no observed survivors
+with the real schedule describes those samples and rounds.
 
 **Do NOT read exhibit 3 as measurements made by this page.** Every gate count, delay and byte
 count there was published by the cited design paper. A browser cannot measure hardware area, and
@@ -226,13 +225,13 @@ Vite + TypeScript, static, no backend. Everything runs in the browser; random va
 
 ### The negative claim
 
-> Rotational pairs pass through SPECK's round function with high probability. That says nothing
-> about SPECK as specified: with its real key schedule the same pairs do not survive two rounds.
+> Rotational pairs pass through SPECK’s round function with high probability in the rotated-key
+> model. In this sample, no pairs survived beyond one round with SPECK’s real key schedule.
+> A finite sample cannot establish a zero probability.
 
 Its evidence fixture is exhibit 5 after both key models have run. In that state every verdict the
-page renders reports success, the round-function column tracks 0.375011^r for six rounds, the
-real-schedule column has found nothing past one round, and the verdict reads as a result and a
-limit at once: **ROUND FUNCTION PRESERVES ROTATION — AND THE REAL CIPHER DOES NOT**. The whole
+page renders reports success, the rotated-key column matches the prediction within 5% for rounds
+1–3, and the real-schedule samples have zero observed survivors in rounds 2–6. The whole
 difference between the two columns is one term — SPECK's key schedule XORs the round counter in at
 every step, and a counter is not rotation-invariant.
 
