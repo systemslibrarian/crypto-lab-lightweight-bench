@@ -292,3 +292,16 @@ GIFT's test vectors come from the designers' repository, `github.com/giftcipher/
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **SIMON and SPECK specifications.** Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013. [Official design report](https://eprint.iacr.org/2013/404). The original specification and test-vector reference already listed by the lab.
+- **GIFT design.** Subhadeep Banik et al. GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption. Cryptographic Hardware and Embedded Systems – CHES 2017, 2017, pp. 321-345. [doi:10.1007/978-3-319-66787-4_16](https://doi.org/10.1007/978-3-319-66787-4_16). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
+- **SKINNY design.** Christof Beierle et al. The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS. Advances in Cryptology – CRYPTO 2016, 2016, pp. 123-153. [doi:10.1007/978-3-662-53008-5_5](https://doi.org/10.1007/978-3-662-53008-5_5). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
+- **PRINCE design.** Julia Borghoff et al. PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications. Advances in Cryptology – ASIACRYPT 2012, 2012, pp. 208-225. [doi:10.1007/978-3-642-34961-4_14](https://doi.org/10.1007/978-3-642-34961-4_14). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

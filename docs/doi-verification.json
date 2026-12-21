@@ -1,0 +1,121 @@
+{
+  "checkedUtc": "2026-12-21T11:39:24.438585+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "EP2017-0622",
+      "catalogRowAtCheck": 19796,
+      "doi": "10.1007/978-3-319-66787-4_16",
+      "crossrefDoi": "10.1007/978-3-319-66787-4_16",
+      "title": "GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption",
+      "crossrefTitle": [
+        "GIFT: A Small Present"
+      ],
+      "crossrefSubtitle": [
+        "Towards Reaching the Limit of Lightweight Encryption"
+      ],
+      "authors": [
+        "Subhadeep Banik",
+        "Sumit Kumar Pandey",
+        "Thomas Peyrin",
+        "Yu Sasaki",
+        "Siang Meng Sim",
+        "Yosuke Todo"
+      ],
+      "year": 2017,
+      "publisher": "Springer International Publishing",
+      "venue": "Cryptographic Hardware and Embedded Systems – CHES 2017",
+      "crossrefPages": "321-345",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-319-66787-4_16",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-319-66787-4_16",
+      "editionNote": "DOI identifies the published proceedings chapter. Catalog entries identify associated ePrint reports, including PRINCE’s full version; no PDF-byte-equivalence or new cryptanalytic claim review is credited."
+    },
+    {
+      "catalogId": "EP2016-0660",
+      "catalogRowAtCheck": 18821,
+      "doi": "10.1007/978-3-662-53008-5_5",
+      "crossrefDoi": "10.1007/978-3-662-53008-5_5",
+      "title": "The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS",
+      "crossrefTitle": [
+        "The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS"
+      ],
+      "crossrefSubtitle": [],
+      "authors": [
+        "Christof Beierle",
+        "Jérémy Jean",
+        "Stefan Kölbl",
+        "Gregor Leander",
+        "Amir Moradi",
+        "Thomas Peyrin",
+        "Yu Sasaki",
+        "Pascal Sasdrich",
+        "Siang Meng Sim"
+      ],
+      "year": 2016,
+      "publisher": "Springer Berlin Heidelberg",
+      "venue": "Advances in Cryptology – CRYPTO 2016",
+      "crossrefPages": "123-153",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-662-53008-5_5",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-662-53008-5_5",
+      "editionNote": "DOI identifies the published proceedings chapter. Catalog entries identify associated ePrint reports, including PRINCE’s full version; no PDF-byte-equivalence or new cryptanalytic claim review is credited."
+    },
+    {
+      "catalogId": "EP2012-0529",
+      "catalogRowAtCheck": 15332,
+      "doi": "10.1007/978-3-642-34961-4_14",
+      "crossrefDoi": "10.1007/978-3-642-34961-4_14",
+      "title": "PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications",
+      "crossrefTitle": [
+        "PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications"
+      ],
+      "crossrefSubtitle": [],
+      "authors": [
+        "Julia Borghoff",
+        "Anne Canteaut",
+        "Tim Güneysu",
+        "Elif Bilge Kavun",
+        "Miroslav Knezevic",
+        "Lars R. Knudsen",
+        "Gregor Leander",
+        "Ventzislav Nikov",
+        "Christof Paar",
+        "Christian Rechberger",
+        "Peter Rombouts",
+        "Søren S. Thomsen",
+        "Tolga Yalçın"
+      ],
+      "year": 2012,
+      "publisher": "Springer Berlin Heidelberg",
+      "venue": "Advances in Cryptology – ASIACRYPT 2012",
+      "crossrefPages": "208-225",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-642-34961-4_14",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-642-34961-4_14",
+      "editionNote": "DOI identifies the published proceedings chapter. Catalog entries identify associated ePrint reports, including PRINCE’s full version; no PDF-byte-equivalence or new cryptanalytic claim review is credited."
+    }
+  ],
+  "otherReferences": [
+    {
+      "label": "SIMON and SPECK specifications",
+      "citation": "Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013.",
+      "doi": null,
+      "catalogId": "EP2013-0404",
+      "checkedUtc": "2026-12-21",
+      "officialSource": "https://eprint.iacr.org/2013/404",
+      "linkLabel": "Official design report",
+      "noDoiReason": "The designers’ publication page lists the original June 2013 report separately from the 2015 DAC article, which has a different title and DOI. This entry identifies report 2013/404 and does not reuse the later article’s DOI.",
+      "note": "The original specification and test-vector reference already listed by the lab.",
+      "title": "The SIMON and SPECK Families of Lightweight Block Ciphers",
+      "authors": [
+        "Ray Beaulieu",
+        "Douglas Shors",
+        "Jason Smith",
+        "Stefan Treatman-Clark",
+        "Bryan Weeks",
+        "Louis Wingers"
+      ],
+      "year": 2013,
+      "identifier": "ePrint 2013/404",
+      "officialVerification": "https://nsacyber.github.io/simon-speck/publications/"
+    }
+  ]
+}

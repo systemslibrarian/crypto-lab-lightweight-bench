@@ -1,0 +1,37 @@
+[
+  {
+    "label": "SIMON and SPECK specifications",
+    "citation": "Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013.",
+    "doi": null,
+    "catalogId": "EP2013-0404",
+    "checkedUtc": "2026-12-21",
+    "officialSource": "https://eprint.iacr.org/2013/404",
+    "linkLabel": "Official design report",
+    "noDoiReason": "The designers’ publication page lists the original June 2013 report separately from the 2015 DAC article, which has a different title and DOI. This entry identifies report 2013/404 and does not reuse the later article’s DOI.",
+    "note": "The original specification and test-vector reference already listed by the lab."
+  },
+  {
+    "label": "GIFT design",
+    "citation": "Subhadeep Banik et al. GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption. Cryptographic Hardware and Embedded Systems – CHES 2017, 2017, pp. 321-345.",
+    "doi": "10.1007/978-3-319-66787-4_16",
+    "catalogId": "EP2017-0622",
+    "checkedUtc": "2026-12-21",
+    "note": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+  },
+  {
+    "label": "SKINNY design",
+    "citation": "Christof Beierle et al. The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS. Advances in Cryptology – CRYPTO 2016, 2016, pp. 123-153.",
+    "doi": "10.1007/978-3-662-53008-5_5",
+    "catalogId": "EP2016-0660",
+    "checkedUtc": "2026-12-21",
+    "note": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+  },
+  {
+    "label": "PRINCE design",
+    "citation": "Julia Borghoff et al. PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications. Advances in Cryptology – ASIACRYPT 2012, 2012, pp. 208-225.",
+    "doi": "10.1007/978-3-642-34961-4_14",
+    "catalogId": "EP2012-0529",
+    "checkedUtc": "2026-12-21",
+    "note": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+  }
+]
