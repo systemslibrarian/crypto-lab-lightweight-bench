@@ -33,5 +33,13 @@
     "catalogId": "EP2012-0529",
     "checkedUtc": "2026-12-21",
     "note": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+  },
+  {
+    "label": "SIMON and SPECK designers’ DAC article",
+    "citation": "Ray Beaulieu, Douglas Shors, Jason Smith, Stefan Treatman-Clark, Bryan Weeks, Louis Wingers. The SIMON and SPECK lightweight block ciphers. Proceedings of the 52nd Annual Design Automation Conference, pp. 1-6, 2015.",
+    "doi": "10.1145/2744769.2747946",
+    "catalogId": "EP2013-0404",
+    "checkedUtc": "2026-12-22",
+    "note": "The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source."
   }
 ]

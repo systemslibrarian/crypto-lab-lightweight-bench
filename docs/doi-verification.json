@@ -1,5 +1,5 @@
 {
-  "checkedUtc": "2026-12-21T11:39:24.438585+00:00",
+  "checkedUtc": "2026-12-22T01:48:06.109708+00:00",
   "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
   "records": [
     {
@@ -91,6 +91,31 @@
       "officialSource": "https://link.springer.com/chapter/10.1007/978-3-642-34961-4_14",
       "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-642-34961-4_14",
       "editionNote": "DOI identifies the published proceedings chapter. Catalog entries identify associated ePrint reports, including PRINCE’s full version; no PDF-byte-equivalence or new cryptanalytic claim review is credited."
+    },
+    {
+      "doi": "10.1145/2744769.2747946",
+      "crossrefDoi": "10.1145/2744769.2747946",
+      "title": "The SIMON and SPECK lightweight block ciphers",
+      "authors": [
+        "Ray Beaulieu",
+        "Douglas Shors",
+        "Jason Smith",
+        "Stefan Treatman-Clark",
+        "Bryan Weeks",
+        "Louis Wingers"
+      ],
+      "editors": [],
+      "year": 2015,
+      "publisher": "ACM",
+      "citation": "Ray Beaulieu, Douglas Shors, Jason Smith, Stefan Treatman-Clark, Bryan Weeks, Louis Wingers. The SIMON and SPECK lightweight block ciphers. Proceedings of the 52nd Annual Design Automation Conference, pp. 1-6, 2015.",
+      "officialSource": "https://dl.acm.org/doi/10.1145/2744769.2747946",
+      "crossrefSource": "https://api.crossref.org/works/10.1145/2744769.2747946",
+      "catalogId": "EP2013-0404",
+      "checkedUtc": "2026-12-22T01:48:06.109695+00:00",
+      "primaryMetadataSource": "https://api.crossref.org/works/10.1145/2744769.2747946",
+      "editionNote": "This is the distinct 2015 DAC article The SIMON and SPECK lightweight block ciphers. The original 2013 design report above remains a separate DOI-free reference and vector baseline. The catalog DOI points to DAC while its title/year name the report; that discrepancy is not silently treated as edition equivalence.",
+      "catalogRowAtCheck": 15869,
+      "catalogIdentityStatus": "The current catalog DOI field points to the 2015 DAC article The SIMON and SPECK lightweight block ciphers, while its title/year identify the separate 2013 design report. The DAC article is added as a distinct publication; its DOI is not assigned to the retained 2013 report. The catalog title/DOI discrepancy is explicit and unresolved."
     }
   ],
   "otherReferences": [
@@ -117,5 +142,44 @@
       "identifier": "ePrint 2013/404",
       "officialVerification": "https://nsacyber.github.io/simon-speck/publications/"
     }
-  ]
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T01:48:06.109706+00:00",
+    "method": "Direct fit to the existing construction and secure implementation, preferring original publications and normative standards; venue and catalog review status considered. Bibliographic selection does not confer scientific review credit.",
+    "records": [
+      {
+        "doi": "10.1007/978-3-319-66787-4_16",
+        "catalogId": "EP2017-0622",
+        "catalogRowAtCheck": 19796,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred.",
+        "selectionReason": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+      },
+      {
+        "doi": "10.1007/978-3-662-53008-5_5",
+        "catalogId": "EP2016-0660",
+        "catalogRowAtCheck": 18821,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred.",
+        "selectionReason": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+      },
+      {
+        "doi": "10.1007/978-3-642-34961-4_14",
+        "catalogId": "EP2012-0529",
+        "catalogRowAtCheck": 15332,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Current Master Catalog DOI matched to the separately verified published edition; catalog/preprint byte equivalence is not inferred.",
+        "selectionReason": "Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped."
+      },
+      {
+        "doi": "10.1145/2744769.2747946",
+        "catalogId": "EP2013-0404",
+        "catalogRowAtCheck": 15869,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "The current catalog DOI field points to the 2015 DAC article The SIMON and SPECK lightweight block ciphers, while its title/year identify the separate 2013 design report. The DAC article is added as a distinct publication; its DOI is not assigned to the retained 2013 report. The catalog title/DOI discrepancy is explicit and unresolved.",
+        "selectionReason": "The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source."
+      }
+    ]
+  },
+  "enrichmentScope": "Minimum-four current catalog work selection for secure protocol components and original cipher/signature constructions. Normative component scopes and distinct editions explicit; no attack development, hardness assessment or scientific acceptance changes."
 }
