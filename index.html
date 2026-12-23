@@ -254,17 +254,36 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Original design and specification references for the five block-cipher implementations.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>SIMON and SPECK specifications.</strong> Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013. <a href="https://eprint.iacr.org/2013/404" target="_blank" rel="noopener noreferrer">Official design report</a>. The original specification and test-vector reference already listed by the lab.</li>
-      <li role="listitem"><strong>GIFT design.</strong> Subhadeep Banik et al. GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption. Cryptographic Hardware and Embedded Systems – CHES 2017, 2017, pp. 321-345. <a href="https://doi.org/10.1007/978-3-319-66787-4_16" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-319-66787-4_16</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
-      <li role="listitem"><strong>SKINNY design.</strong> Christof Beierle et al. The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS. Advances in Cryptology – CRYPTO 2016, 2016, pp. 123-153. <a href="https://doi.org/10.1007/978-3-662-53008-5_5" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-662-53008-5_5</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
-      <li role="listitem"><strong>PRINCE design.</strong> Julia Borghoff et al. PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications. Advances in Cryptology – ASIACRYPT 2012, 2012, pp. 208-225. <a href="https://doi.org/10.1007/978-3-642-34961-4_14" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-642-34961-4_14</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
-      <li role="listitem"><strong>SIMON and SPECK designers’ DAC article.</strong> Ray Beaulieu, Douglas Shors, Jason Smith, Stefan Treatman-Clark, Bryan Weeks, Louis Wingers. The SIMON and SPECK lightweight block ciphers. Proceedings of the 52nd Annual Design Automation Conference, pp. 1-6, 2015. <a href="https://doi.org/10.1145/2744769.2747946" target="_blank" rel="noopener noreferrer">doi:10.1145/2744769.2747946</a>. The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source.</li>
+      <li><strong>SIMON and SPECK specifications.</strong> Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013. <a href="https://eprint.iacr.org/2013/404" target="_blank" rel="noopener noreferrer">Official design report</a>. The original specification and test-vector reference already listed by the lab.</li>
+      <li><strong>GIFT design.</strong> Subhadeep Banik et al. GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption. Cryptographic Hardware and Embedded Systems – CHES 2017, 2017, pp. 321-345. <a href="https://doi.org/10.1007/978-3-319-66787-4_16" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-319-66787-4_16</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
+      <li><strong>SKINNY design.</strong> Christof Beierle et al. The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS. Advances in Cryptology – CRYPTO 2016, 2016, pp. 123-153. <a href="https://doi.org/10.1007/978-3-662-53008-5_5" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-662-53008-5_5</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
+      <li><strong>PRINCE design.</strong> Julia Borghoff et al. PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications. Advances in Cryptology – ASIACRYPT 2012, 2012, pp. 208-225. <a href="https://doi.org/10.1007/978-3-642-34961-4_14" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-642-34961-4_14</a>. Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.</li>
+      <li><strong>SIMON and SPECK designers’ DAC article.</strong> Ray Beaulieu, Douglas Shors, Jason Smith, Stefan Treatman-Clark, Bryan Weeks, Louis Wingers. The SIMON and SPECK lightweight block ciphers. Proceedings of the 52nd Annual Design Automation Conference, pp. 1-6, 2015. <a href="https://doi.org/10.1145/2744769.2747946" target="_blank" rel="noopener noreferrer">doi:10.1145/2744769.2747946</a>. The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source.</li>
+      <li><strong>Reflection cryptanalysis of PRINCE.</strong> Hadi Soleimany, Céline Blondeau, Xiaoli Yu, Wenling Wu, Kaisa Nyberg, Huiling Zhang, Lei Zhang, Yanfeng Wang. Reflection Cryptanalysis of PRINCE-Like Ciphers. Journal of Cryptology 28(3), 2015, pp. 718-744. <a href="https://doi.org/10.1007/s00145-013-9175-4" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-013-9175-4</a>. Cryptanalysis that targets the reflection structure of PRINCE and of ciphers built like it: the same α-reflection that lets Exhibit 4 decrypt with PRINCE&#39;s own encryption circuit.</li>
+      <li><strong>Rotational cryptanalysis of ARX.</strong> Dmitry Khovratovich, Ivica Nikolić, Josef Pieprzyk, Przemysław Sokołowski, Ron Steinfeld. Rotational Cryptanalysis of ARX Revisited. Fast Software Encryption – FSE 2015, 2015, pp. 519-536. <a href="https://doi.org/10.1007/978-3-662-48116-5_25" target="_blank" rel="noopener noreferrer">doi:10.1007/978-3-662-48116-5_25</a>. The published version of ePrint 2015/095, the source Exhibit 5 cites for its two formulas: Lemma 1, the probability that a rotational pair survives one modular addition, and Lemma 2, the probability for chained additions, which the exhibit counts exhaustively against the per-addition product.</li>
+      <li><strong>Rotational pairs and constants.</strong> Tomer Ashur, Yunwen Liu. Rotational Cryptanalysis in the Presence of Constants. IACR Transactions on Symmetric Cryptology 2016(1), 2016, pp. 57-70. <a href="https://doi.org/10.46586/tosc.v2016.i1.57-70" target="_blank" rel="noopener noreferrer">doi:10.46586/tosc.v2016.i1.57-70</a>. Studies how constants injected into the state affect rotational cryptanalysis, introduces the rotational-XOR (RX) difference that accounts for them, and checks its formula on Speck32/64 with a 7-round distinguisher: background to Exhibit 5, where rotational pairs stop surviving once SPECK&#39;s key schedule XORs in its round counter.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-biham-lens/">Biham Lens</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-matsui-line/">Matsui Line</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-aes-anatomy/">AES Anatomy</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-feistel-forge/">Feistel Forge</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-sector-vault/">Sector Vault</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-format-ward/">Format Ward</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <footer class="scripture-footer">
         <p class="footer-links">

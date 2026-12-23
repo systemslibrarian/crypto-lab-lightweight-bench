@@ -41,5 +41,29 @@
     "catalogId": "EP2013-0404",
     "checkedUtc": "2026-12-22",
     "note": "The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source."
+  },
+  {
+    "label": "Reflection cryptanalysis of PRINCE",
+    "citation": "Hadi Soleimany, Céline Blondeau, Xiaoli Yu, Wenling Wu, Kaisa Nyberg, Huiling Zhang, Lei Zhang, Yanfeng Wang. Reflection Cryptanalysis of PRINCE-Like Ciphers. Journal of Cryptology 28(3), 2015, pp. 718-744.",
+    "doi": "10.1007/s00145-013-9175-4",
+    "catalogId": "CL14215",
+    "checkedUtc": "2026-12-23",
+    "note": "Cryptanalysis that targets the reflection structure of PRINCE and of ciphers built like it: the same α-reflection that lets Exhibit 4 decrypt with PRINCE's own encryption circuit."
+  },
+  {
+    "label": "Rotational cryptanalysis of ARX",
+    "citation": "Dmitry Khovratovich, Ivica Nikolić, Josef Pieprzyk, Przemysław Sokołowski, Ron Steinfeld. Rotational Cryptanalysis of ARX Revisited. Fast Software Encryption – FSE 2015, 2015, pp. 519-536.",
+    "doi": "10.1007/978-3-662-48116-5_25",
+    "catalogId": "CL4398",
+    "checkedUtc": "2026-12-23",
+    "note": "The published version of ePrint 2015/095, the source Exhibit 5 cites for its two formulas: Lemma 1, the probability that a rotational pair survives one modular addition, and Lemma 2, the probability for chained additions, which the exhibit counts exhaustively against the per-addition product."
+  },
+  {
+    "label": "Rotational pairs and constants",
+    "citation": "Tomer Ashur, Yunwen Liu. Rotational Cryptanalysis in the Presence of Constants. IACR Transactions on Symmetric Cryptology 2016(1), 2016, pp. 57-70.",
+    "doi": "10.46586/tosc.v2016.i1.57-70",
+    "catalogId": "CL2632",
+    "checkedUtc": "2026-12-23",
+    "note": "Studies how constants injected into the state affect rotational cryptanalysis, introduces the rotational-XOR (RX) difference that accounts for them, and checks its formula on Speck32/64 with a 7-round distinguisher: background to Exhibit 5, where rotational pairs stop surviving once SPECK's key schedule XORs in its round counter."
   }
 ]

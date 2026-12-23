@@ -155,23 +155,6 @@ npm run mutations    # 16 mutations, each one proving a test bites
 
 The Playwright suites build first and serve on port **4246** with `--strictPort`.
 
-## Related Demos
-
-- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/) — differential
-  cryptanalysis, and the only other lab in this suite implementing a lightweight cipher (PRESENT,
-  which GIFT is a deliberate redesign of).
-- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/) — linear
-  cryptanalysis, the other attack family these designs quote bounds against.
-- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/) — the cipher all five
-  of these are trying to be smaller than, step by step.
-- [Feistel Forge](https://systemslibrarian.github.io/crypto-lab-feistel-forge/) — the Feistel
-  structure SIMON and SPECK use, taken apart with DES.
-- [Sector Vault](https://systemslibrarian.github.io/crypto-lab-sector-vault/) — tweakable
-  encryption from the other direction: a tweakable *mode* (XTS) built from a cipher with no tweak
-  input, where SKINNY has one natively.
-- [Format Ward](https://systemslibrarian.github.io/crypto-lab-format-ward/) — tweaks in
-  format-preserving encryption.
-
 ## Build & Verify
 
 Vite + TypeScript, static, no backend. Everything runs in the browser; random values come from
@@ -297,12 +280,30 @@ GIFT's test vectors come from the designers' repository, `github.com/giftcipher/
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **SIMON and SPECK specifications.** Ray Beaulieu et al. The SIMON and SPECK Families of Lightweight Block Ciphers. Cryptology ePrint Archive, Report 2013/404, 2013. [Official design report](https://eprint.iacr.org/2013/404). The original specification and test-vector reference already listed by the lab.
 - **GIFT design.** Subhadeep Banik et al. GIFT: A Small Present: Towards Reaching the Limit of Lightweight Encryption. Cryptographic Hardware and Embedded Systems – CHES 2017, 2017, pp. 321-345. [doi:10.1007/978-3-319-66787-4_16](https://doi.org/10.1007/978-3-319-66787-4_16). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
 - **SKINNY design.** Christof Beierle et al. The SKINNY Family of Block Ciphers and Its Low-Latency Variant MANTIS. Advances in Cryptology – CRYPTO 2016, 2016, pp. 123-153. [doi:10.1007/978-3-662-53008-5_5](https://doi.org/10.1007/978-3-662-53008-5_5). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
 - **PRINCE design.** Julia Borghoff et al. PRINCE – A Low-Latency Block Cipher for Pervasive Computing Applications. Advances in Cryptology – ASIACRYPT 2012, 2012, pp. 208-225. [doi:10.1007/978-3-642-34961-4_14](https://doi.org/10.1007/978-3-642-34961-4_14). Published design reference for the cipher named by this lab; existing analysis exhibits are separately scoped.
 - **SIMON and SPECK designers’ DAC article.** Ray Beaulieu, Douglas Shors, Jason Smith, Stefan Treatman-Clark, Bryan Weeks, Louis Wingers. The SIMON and SPECK lightweight block ciphers. Proceedings of the 52nd Annual Design Automation Conference, pp. 1-6, 2015. [doi:10.1145/2744769.2747946](https://doi.org/10.1145/2744769.2747946). The designers’ 2015 DAC article provides a separately published application and implementation discussion for SIMON and SPECK. It is not the original 2013 report linked above; keep that report as the specification and Appendix B/C vector source.
+- **Reflection cryptanalysis of PRINCE.** Hadi Soleimany, Céline Blondeau, Xiaoli Yu, Wenling Wu, Kaisa Nyberg, Huiling Zhang, Lei Zhang, Yanfeng Wang. Reflection Cryptanalysis of PRINCE-Like Ciphers. Journal of Cryptology 28(3), 2015, pp. 718-744. [doi:10.1007/s00145-013-9175-4](https://doi.org/10.1007/s00145-013-9175-4). Cryptanalysis that targets the reflection structure of PRINCE and of ciphers built like it: the same α-reflection that lets Exhibit 4 decrypt with PRINCE's own encryption circuit.
+- **Rotational cryptanalysis of ARX.** Dmitry Khovratovich, Ivica Nikolić, Josef Pieprzyk, Przemysław Sokołowski, Ron Steinfeld. Rotational Cryptanalysis of ARX Revisited. Fast Software Encryption – FSE 2015, 2015, pp. 519-536. [doi:10.1007/978-3-662-48116-5_25](https://doi.org/10.1007/978-3-662-48116-5_25). The published version of ePrint 2015/095, the source Exhibit 5 cites for its two formulas: Lemma 1, the probability that a rotational pair survives one modular addition, and Lemma 2, the probability for chained additions, which the exhibit counts exhaustively against the per-addition product.
+- **Rotational pairs and constants.** Tomer Ashur, Yunwen Liu. Rotational Cryptanalysis in the Presence of Constants. IACR Transactions on Symmetric Cryptology 2016(1), 2016, pp. 57-70. [doi:10.46586/tosc.v2016.i1.57-70](https://doi.org/10.46586/tosc.v2016.i1.57-70). Studies how constants injected into the state affect rotational cryptanalysis, introduces the rotational-XOR (RX) difference that accounts for them, and checks its formula on Speck32/64 with a 7-round distinguisher: background to Exhibit 5, where rotational pairs stop surviving once SPECK's key schedule XORs in its round counter.
 
 <!-- END GENERATED FURTHER READING -->
 
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/)
+- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/)
+- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/)
+- [Feistel Forge](https://systemslibrarian.github.io/crypto-lab-feistel-forge/)
+- [Sector Vault](https://systemslibrarian.github.io/crypto-lab-sector-vault/)
+- [Format Ward](https://systemslibrarian.github.io/crypto-lab-format-ward/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
+The page and these two lists share `src/reading.json` and `src/related.json`. Run `npm run reading:write` in the application directory after editing either; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

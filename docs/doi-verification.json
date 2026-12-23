@@ -1,6 +1,6 @@
 {
   "checkedUtc": "2026-12-22T01:48:06.109708+00:00",
-  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged. Research and attack papers added 2026-12-23 were checked against OpenAlex (title, year, authors, abstract where OpenAlex has one) and their Master Catalog rows.",
   "records": [
     {
       "catalogId": "EP2017-0622",
@@ -116,6 +116,66 @@
       "editionNote": "This is the distinct 2015 DAC article The SIMON and SPECK lightweight block ciphers. The original 2013 design report above remains a separate DOI-free reference and vector baseline. The catalog DOI points to DAC while its title/year name the report; that discrepancy is not silently treated as edition equivalence.",
       "catalogRowAtCheck": 15869,
       "catalogIdentityStatus": "The current catalog DOI field points to the 2015 DAC article The SIMON and SPECK lightweight block ciphers, while its title/year identify the separate 2013 design report. The DAC article is added as a distinct publication; its DOI is not assigned to the retained 2013 report. The catalog title/DOI discrepancy is explicit and unresolved."
+    },
+    {
+      "doi": "10.1007/s00145-013-9175-4",
+      "title": "Reflection Cryptanalysis of PRINCE-Like Ciphers",
+      "authors": [
+        "Hadi Soleimany",
+        "Céline Blondeau",
+        "Xiaoli Yu",
+        "Wenling Wu",
+        "Kaisa Nyberg",
+        "Huiling Zhang",
+        "Lei Zhang",
+        "Yanfeng Wang"
+      ],
+      "year": 2015,
+      "venue": "Journal of Cryptology 28(3)",
+      "pages": "718-744",
+      "catalogId": "CL14215",
+      "catalogStatus": "Master Catalog row CL14215 has the same DOI, title, first author and year (2015, the year of volume 28, issue 3). OpenAlex dates the record 2013-12-13, the online-first date; the year cited is that of the printed volume.",
+      "citation": "Hadi Soleimany, Céline Blondeau, Xiaoli Yu, Wenling Wu, Kaisa Nyberg, Huiling Zhang, Lei Zhang, Yanfeng Wang. Reflection Cryptanalysis of PRINCE-Like Ciphers. Journal of Cryptology 28(3), 2015, pp. 718-744.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-013-9175-4",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI or for its FSE 2013 proceedings record (10.1007/978-3-662-43933-3_5). The note states only the paper's subject, which its title names, and how it connects to Exhibit 4."
+    },
+    {
+      "doi": "10.1007/978-3-662-48116-5_25",
+      "title": "Rotational Cryptanalysis of ARX Revisited",
+      "authors": [
+        "Dmitry Khovratovich",
+        "Ivica Nikolić",
+        "Josef Pieprzyk",
+        "Przemysław Sokołowski",
+        "Ron Steinfeld"
+      ],
+      "year": 2015,
+      "venue": "Fast Software Encryption – FSE 2015, Springer",
+      "pages": "519-536",
+      "catalogId": "CL4398",
+      "catalogStatus": "Master Catalog row CL4398 has the same DOI, title, first author and year, and names ePrint 2015/095, the report src/analysis/rotational.ts and Exhibit 5 cite for Lemma 1 and Lemma 2.",
+      "citation": "Dmitry Khovratovich, Ivica Nikolić, Josef Pieprzyk, Przemysław Sokołowski, Ron Steinfeld. Rotational Cryptanalysis of ARX Revisited. Fast Software Encryption – FSE 2015, 2015, pp. 519-536.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-662-48116-5_25",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note claims no more than the title and the lab's own text, which cites the paper."
+    },
+    {
+      "doi": "10.46586/tosc.v2016.i1.57-70",
+      "title": "Rotational Cryptanalysis in the Presence of Constants",
+      "authors": [
+        "Tomer Ashur",
+        "Yunwen Liu"
+      ],
+      "year": 2016,
+      "venue": "IACR Transactions on Symmetric Cryptology 2016(1)",
+      "pages": "57-70",
+      "catalogId": "CL2632",
+      "catalogStatus": "Master Catalog row CL2632 has the same DOI, title, first author and year.",
+      "citation": "Tomer Ashur, Yunwen Liu. Rotational Cryptanalysis in the Presence of Constants. IACR Transactions on Symmetric Cryptology 2016(1), 2016, pp. 57-70.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.46586/tosc.v2016.i1.57-70",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "The note follows the OpenAlex abstract: constants injected into the state, the RX-difference, its transition formula around modular addition checked on Speck32/64, and a 7-round distinguisher."
     }
   ],
   "otherReferences": [
