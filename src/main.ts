@@ -71,7 +71,11 @@ function init(): void {
 
   names.forEach((name, index) => {
     const tab = tabEl(name);
-    tab.addEventListener('click', () => select(name));
+    tab.addEventListener('click', () => {
+      select(name);
+      // A click also brings the panel's top to just under the sticky top bar (its scroll-margin-top).
+      panelEl(name).scrollIntoView({ block: 'start' });
+    });
     tab.addEventListener('keydown', (event) => {
       // Roving tabindex, per the WAI-ARIA tabs pattern.
       let next: number | null = null;

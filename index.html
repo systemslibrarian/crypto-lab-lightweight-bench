@@ -202,13 +202,13 @@
       </section>
 
       <nav class="tabs" aria-label="Exhibits">
-        <div class="tab-list" role="tablist" aria-label="Lightweight Bench exhibits">
-          <button class="tab-btn" role="tab" id="tab-bench" aria-selected="true" aria-controls="panel-bench" data-panel="bench">Five Ciphers</button>
-          <button class="tab-btn" role="tab" id="tab-rounds" aria-selected="false" aria-controls="panel-rounds" data-panel="rounds" tabindex="-1">Round Functions</button>
-          <button class="tab-btn" role="tab" id="tab-goals" aria-selected="false" aria-controls="panel-goals" data-panel="goals" tabindex="-1">Three Goals</button>
-          <button class="tab-btn" role="tab" id="tab-reflection" aria-selected="false" aria-controls="panel-reflection" data-panel="reflection" tabindex="-1">PRINCE Backwards</button>
-          <button class="tab-btn" role="tab" id="tab-rotational" aria-selected="false" aria-controls="panel-rotational" data-panel="rotational" tabindex="-1">Rotational Pairs</button>
-          <button class="tab-btn" role="tab" id="tab-tweak" aria-selected="false" aria-controls="panel-tweak" data-panel="tweak" tabindex="-1">SKINNY Tweak</button>
+        <div class="tab-list exhibit-strip" role="tablist" aria-label="Lightweight Bench exhibits">
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-bench" aria-selected="true" aria-controls="panel-bench" data-panel="bench"><span class="exhibit-strip-num" aria-hidden="true">01</span> Five Ciphers</button>
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-rounds" aria-selected="false" aria-controls="panel-rounds" data-panel="rounds" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">02</span> Round Functions</button>
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-goals" aria-selected="false" aria-controls="panel-goals" data-panel="goals" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">03</span> Three Goals</button>
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-reflection" aria-selected="false" aria-controls="panel-reflection" data-panel="reflection" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">04</span> PRINCE Backwards</button>
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-rotational" aria-selected="false" aria-controls="panel-rotational" data-panel="rotational" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">05</span> Rotational Pairs</button>
+          <button class="tab-btn exhibit-strip-item" role="tab" id="tab-tweak" aria-selected="false" aria-controls="panel-tweak" data-panel="tweak" tabindex="-1"><span class="exhibit-strip-num" aria-hidden="true">06</span> SKINNY Tweak</button>
         </div>
       </nav>
 
@@ -219,36 +219,36 @@
         <section id="panel-reflection" class="panel" role="tabpanel" aria-labelledby="tab-reflection" tabindex="0" hidden></section>
         <section id="panel-rotational" class="panel" role="tabpanel" aria-labelledby="tab-rotational" tabindex="0" hidden></section>
         <section id="panel-tweak" class="panel" role="tabpanel" aria-labelledby="tab-tweak" tabindex="0" hidden></section>
-      </main>
 
-      <section class="scope-card" aria-labelledby="scope-heading">
-        <h2 id="scope-heading">What this page is not</h2>
-        <ul role="list">
-          <li role="listitem">
-            <strong>Not production crypto.</strong> This is a teaching demo. None of these
-            implementations is constant-time, none is side-channel hardened, and none should
-            encrypt anything you care about.
-          </li>
-          <li role="listitem">
-            <strong>Not a hardware measurement.</strong> Exhibit 3 shows figures the design papers
-            published, attributed to those papers. This page measures no area, no latency and no
-            code size of its own, and a browser could not.
-          </li>
-          <li role="listitem">
-            <strong>Not an attack.</strong> Exhibit 5 counts a property of a round function. It is
-            not a break of SPECK, and the exhibit shows you why not.
-          </li>
-          <li role="listitem">
-            <strong>Not a ranking.</strong> Nothing here says which cipher is more secure. The
-            three goals are trade-offs, not scores.
-          </li>
-          <li role="listitem">
-            <strong>Not every family member.</strong> MANTIS (the low-latency variant in the SKINNY
-            paper) and PRINCEv2 are out of scope, as are modes of operation — every cipher here
-            runs on one single block.
-          </li>
-        </ul>
-      </section>
+        <section class="scope-card" aria-labelledby="scope-heading">
+          <h2 id="scope-heading">What this page is not</h2>
+          <ul role="list">
+            <li role="listitem">
+              <strong>Not production crypto.</strong> This is a teaching demo. None of these
+              implementations is constant-time, none is side-channel hardened, and none should
+              encrypt anything you care about.
+            </li>
+            <li role="listitem">
+              <strong>Not a hardware measurement.</strong> Exhibit 3 shows figures the design papers
+              published, attributed to those papers. This page measures no area, no latency and no
+              code size of its own, and a browser could not.
+            </li>
+            <li role="listitem">
+              <strong>Not an attack.</strong> Exhibit 5 counts a property of a round function. It is
+              not a break of SPECK, and the exhibit shows you why not.
+            </li>
+            <li role="listitem">
+              <strong>Not a ranking.</strong> Nothing here says which cipher is more secure. The
+              three goals are trade-offs, not scores.
+            </li>
+            <li role="listitem">
+              <strong>Not every family member.</strong> MANTIS (the low-latency variant in the SKINNY
+              paper) and PRINCEv2 are out of scope, as are modes of operation — every cipher here
+              runs on one single block.
+            </li>
+          </ul>
+        </section>
+      </main>
 
       <!-- BEGIN GENERATED FURTHER READING -->
 
@@ -286,14 +286,6 @@
 <!-- END GENERATED RELATED DEMOS -->
 
 <footer class="scripture-footer">
-        <p class="footer-links">
-          Related demos:
-          <a href="https://systemslibrarian.github.io/crypto-lab-biham-lens/" target="_blank" rel="noopener noreferrer">crypto-lab-biham-lens</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-aes-anatomy/" target="_blank" rel="noopener noreferrer">crypto-lab-aes-anatomy</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-feistel-forge/" target="_blank" rel="noopener noreferrer">crypto-lab-feistel-forge</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-matsui-line/" target="_blank" rel="noopener noreferrer">crypto-lab-matsui-line</a> ·
-          <a href="https://systemslibrarian.github.io/crypto-lab-sector-vault/" target="_blank" rel="noopener noreferrer">crypto-lab-sector-vault</a>
-        </p>
         <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
       </footer>
     </div>

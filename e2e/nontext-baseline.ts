@@ -17,10 +17,10 @@
  * IT IS EMPTY, AND THAT IS THE POINT — this is the terminal state of the
  * ratchet, not an unrun check. Every control on this page was given an
  * explicit edge in `src/styles.css` rather than listed here: `--border-strong`
- * on every input, select and secondary button, `--accent` on the primary
- * button and the selected tab (both of which then clear 3:1 on fill-vs-surround
- * because the accent is light against a dark panel), and `--border` on every
- * card, table cell and trace column. The shared top bar's `.cl-btn`, which
+ * on every input, select, secondary button and exhibit strip cell, `--accent`
+ * on the primary button (which then clears 3:1 on fill-vs-surround because the
+ * accent is light against a dark panel), and `--border` on every card, table
+ * cell and trace column. The shared top bar's `.cl-btn`, which
  * older labs in this fleet baselined at about 1.49:1, draws its edge from
  * `--cl-ink` in the copy used here and clears 3:1 — which is why the two
  * entries most of this fleet carries are absent too.
